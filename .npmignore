@@ -1,9 +1,0 @@
-/lib/index.d.ts
-/lib/index.ts
-/node_modules
-package-lock.json
-index.ts
-index.d.ts
-tsconfig.json
-yarn.lock
-example_node_extract.js

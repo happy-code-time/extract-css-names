@@ -1,27 +1,34 @@
 {
-  "name": "extract-css-names",
-  "version": "1.0.0",
-  "description": "Extract class names and ids from css files.",
-  "main": "index.js",
+  "name": "@hctlabs/extract-css-names",
+  "version": "2.0.0",
+  "description": "High-performance CSS/SCSS/Tailwind/Bootstrap class and ID extractor with path-scoped prefixing and multi-algorithm hashing (atomic & bundle modes).",
+  "type": "module",
+  "main": "./lib/index.mjs",
+  "types": "./lib/index.d.ts",
+  "exports": {
+    ".": "./lib/index.mjs"
+  },
   "scripts": {
-    "build": "./node_modules/typescript/bin/tsc -p ./tsconfig.json",
-    "watch": "./node_modules/typescript/bin/tsc -p ./tsconfig.json --watch"
+    "test": "node --test tests/extract-css-names.test.mjs"
   },
   "keywords": [
-    "extract css",
-    "extract css names"
+    "extract-css-names",
+    "css-obfuscator",
+    "tailwind-obfuscator",
+    "class-hasher",
+    "symfony"
   ],
-  "author": "David Janitzek <david.janitzek@gmail.com>",
+  "author": "hctlabs",
   "license": "MIT",
-  "dependencies": {
-    "chalk": "^4.1.2",
-    "fs": "^0.0.1-security",
-    "path": "^0.12.7",
-    "readline": "^1.3.0",
-    "tty": "^1.0.1"
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/happy-code-time/extract-css-names.git"
   },
-  "devDependencies": {
-    "@types/node": "^16.10.3",
-    "typescript": "^4.4.3"
-  }
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "lib",
+    "README.md"
+  ]
 }
